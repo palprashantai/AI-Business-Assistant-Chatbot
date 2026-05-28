@@ -1,0 +1,29 @@
+{
+  "name": "ai-business-assistant",
+  "version": "1.0.0",
+  "description": "AI-powered business assistant chatbot backend",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "db:init": "node seeders/seed.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.11.4",
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "mysql2": "^3.9.7",
+    "openai": "^4.47.1",
+    "sequelize": "^6.37.3",
+    "swagger-ui-express": "^5.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "private": true
+}
