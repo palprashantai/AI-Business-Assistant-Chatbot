@@ -126,6 +126,7 @@ class DBService {
 
     // 3. Attributes
     if (queryOptions.attributes) {
+      
       sequelizeOptions.attributes = this.parseAttributes(queryOptions.attributes);
     }
 
